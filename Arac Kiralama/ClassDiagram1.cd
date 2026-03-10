@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Arac_Kiralama.Araba">
+    <Position X="4" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAIQAABAAAAAAAAgAAAAAAAAAQAA=</HashCode>
+      <FileName>Araba.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Arac_Kiralama.Arac">
+    <Position X="5.5" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAUAEAAAAAAAACAIAAARAAAABAAAAAAAgAAAAAQAA=</HashCode>
+      <FileName>Arac.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Arac_Kiralama.ElektrikliAraba">
+    <Position X="4" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABAAEAAAAAAAAABAAAAAAAAAAQAAAAAAAUAA=</HashCode>
+      <FileName>ElektrikliAraba.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Arac_Kiralama.Motosiklet">
+    <Position X="6.75" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAIAAABAEAgAAAAAAAAAAAAAAQAA=</HashCode>
+      <FileName>Motosiklet.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Arac_Kiralama.Program">
+    <Position X="9" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="Arac_Kiralama.IElektrikliArac">
+    <Position X="9" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABAAEAAAAAAAAAAAAAAAAAAAAQAAAAAAAEAA=</HashCode>
+      <FileName>IElektrikliArac.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

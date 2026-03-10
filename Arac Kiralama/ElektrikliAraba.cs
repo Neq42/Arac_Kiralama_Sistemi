@@ -25,7 +25,7 @@ namespace Arac_Kiralama
         }
         public override void AracBilgileriniGoster()
         {
-            base.AracBilgileriniGoster();
+            GenelBilgi();
             bataryaDurumunuGoster();
             Console.WriteLine($"Tahmini Şarj Süresi: {sarjSuresiHesapla()} saat");
         }
